@@ -1,0 +1,21 @@
+{
+  "name": "vjs_character",
+  "version": "0.1.0",
+  "private": true,
+  "description": "vjs character CRUD, persistence and in-world loading",
+  "scripts": {
+    "build": "node build.js",
+    "watch": "node build.js --watch",
+    "typecheck": "tsc -p src/server/tsconfig.json && tsc -p src/client/tsconfig.json && tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@overextended/oxmysql": "^2.14.3"
+  },
+  "devDependencies": {
+    "@citizenfx/client": "^2.0.38220-1",
+    "@citizenfx/server": "^2.0.38220-1",
+    "@types/node": "^16.18.126",
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2"
+  }
+}

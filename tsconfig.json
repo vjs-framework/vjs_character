@@ -1,0 +1,5 @@
+{
+  // Shared code only (no natives). Server and client have their own configs in src/<side>/.
+  "extends": "../tsconfig.base.json",
+  "include": ["src/shared/**/*.ts"]
+}
